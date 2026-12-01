@@ -21,7 +21,7 @@ https://badiburg.ratsinfomanagement.net/,,403x8 404x4 400x1
 https://badlaer.ris.itebo.de/bi/,,404x24
 https://badpyrmont.ratsinfomanagement.net/,,robots.txtx13
 https://baltrum.gremien.info/,,200x13
-https://barssel.more-rubin1.de/page.php,,ConnectionErrorx13
+https://barssel.more-rubin1.de/page.php,,SSLErrorx13
 https://berne.mein-intra.net/login,,200x11 404x2
 https://beverstedt.ratsinfomanagement.net/,,403x8 404x4 400x1
 https://bis.visselhoevede.de/,,404x13
@@ -46,7 +46,7 @@ https://buergerinfo.lemwerder.de/,,404x13
 https://buergerinfo.lkclp.de/,,404x13
 https://buergerinfo.neuenkirchen-voerden.de/,,404x13
 https://buergerinfo.norden.de/,,404x13
-https://buergerinfo.oldenburg.de/,,robots.txtx13
+https://buergerinfo.oldenburg.de/,,200x13
 https://buergerinfo.samtgemeinde-esens.de/,,404x13
 https://buergerinfo.schortens.de/,,404x13
 https://buergerinfo.sgfintel.de/,,404x13
@@ -63,14 +63,14 @@ https://cuxhaven.ratsinfomanagement.net/,,robots.txtx13
 https://delligsen.ratsinfomanagement.net/,,403x8 404x4 400x1
 https://dissen.ratsinfomanagement.net/,,403x8 404x4 400x1
 https://dornum.gremien.info/,,200x13
-https://e-government.hannover-stadt.de/lhhsimwebre.nsf,,200x13
+https://e-government.hannover-stadt.de/lhhsimwebre.nsf,,200x12 ReadTimeoutx1
 https://egov3.heidekreis.de/somacos-nk/nkbi/,,ConnectTimeoutx35
 https://egov3.heidekreis.de/somacos/buergerinfo/,,ConnectTimeoutx35
 https://emlichheim.gremien.info/,,200x13
 https://emsbueren.gremien.info/,,200x13
 https://emstek.gremien.info/,,200x13
 https://eschershausen-stadtoldendorf.ratsinfomanagement.net/,,403x8 404x4 400x1
-https://essen-oldb.more-rubin1.de/index.php,,ConnectionErrorx13
+https://essen-oldb.more-rubin1.de/index.php,,SSLErrorx13
 https://flecken-langwedel.ratsinfomanagement.net/,,robots.txtx13
 https://flecken-ottersberg.ratsinfomanagement.net/,,robots.txtx13
 https://fuerstenauris.itebo.de/bi/,,404x13 400x11
@@ -97,7 +97,7 @@ https://hemmoor.ratsinfomanagement.net/,,robots.txtx13
 https://herzlakeris.itebo.de/bi/,,404x24
 https://hilter.ris.itebo.de/bi/,,404x24
 https://hinte.ris-portal.de/,,robots.txtx13
-https://holdorf.more-rubin1.de/profil.php,,ConnectionErrorx13
+https://holdorf.more-rubin1.de/profil.php,,SSLErrorx13
 https://kirchlinteln.ratsinfomanagement.net/,,robots.txtx13
 https://kis.landkreis-goslar.de/sessionnet_bi/,,robots.txtx24
 https://kis.lkos.de/bi/,,404x24
@@ -126,7 +126,7 @@ https://norderney.ris.itebo.de/bi/,,404x13 400x11
 https://nordhuemmling.gremien.info/,,200x13
 https://nordkehdingen.ratsinfomanagement.net/,,403x8 404x4 400x1
 https://nordstemmen.ratsinfomanagement.net/,,403x8 404x4 200x1
-https://northeim.more-rubin1.de/,,ConnectionErrorx13
+https://northeim.more-rubin1.de/,,SSLErrorx13
 https://oldenburg-kreis.ratsinfomanagement.net/,,403x8 404x4 400x1
 https://ostercappeln.ris-portal.de/,,robots.txtx13
 https://osterholz-scharmbeck.ratsinfomanagement.net/,,robots.txtx13
@@ -135,7 +135,7 @@ https://papenburg.gremien.info/,,200x13
 https://pattensen.gremien.info/,,200x13
 https://rat.gellersen.de/buergerinfo/,,404x24
 https://rat.weener.de/buergerinfo/,,ConnectTimeoutx24
-https://ratsinfo-bruvi.de/buergerinfo/,,404x13 ConnectTimeoutx11
+https://ratsinfo-bruvi.de/buergerinfo/,,404x24
 https://ratsinfo-lohne.de/bi/,,404x24
 https://ratsinfo.bad-gandersheim.de/bi/,,404x24
 https://ratsinfo.barsinghausen.de/bi/,,404x24
@@ -154,7 +154,7 @@ https://ratsinfo.holtriem.de/,,404x13
 https://ratsinfo.jemgum.de/,,404x13
 https://ratsinfo.kreis-ni.de/bi/,,404x24
 https://ratsinfo.laatzen.de/public/,,robots.txtx23
-https://ratsinfo.luechow-dannenberg.de/buergerinfo/,,ConnectionErrorx16 404x8
+https://ratsinfo.luechow-dannenberg.de/buergerinfo/,,404x11 ConnectionErrorx10 403x3
 https://ratsinfo.nienburg.de/bineu/,,404x24
 https://ratsinfo.nordhorn.de/,,403x8 404x4 400x1
 https://ratsinfo.obernkirchen.de/bi/,,404x24
@@ -193,7 +193,7 @@ https://ris.hannit.de/public/,,robots.txtx23
 https://ris.helmstedt.de/,,200x13
 https://ris.hohenhameln.de/bi/,,404x24
 https://ris.kdgoe.de/DAS_public/,,503x13 404x10 500x1
-https://ris.kdgoe.de/EIN_public/,,503x13 404x11
+https://ris.kdgoe.de/EIN_public/,,503x13 404x10 500x1
 https://ris.kdgoe.de/HAR_public/,,503x13 404x10 500x1
 https://ris.kdgoe.de/HAT_public/,,503x13 404x10 500x1
 https://ris.kdgoe.de/MOR_public/,,503x13 404x10 200x1
@@ -284,7 +284,7 @@ https://westoverledingen.ratsinfomanagement.net/,,403x8 404x4 400x1
 https://wiesmoor-sessionet.active-city.net/bi/,,404x24
 https://worpswede.ratsinfomanagement.net/,,403x8 404x4 400x1
 https://wunstorf.gremien.info/,,200x13
-https://www.adelebsen.de/seite/293879,,403x21 404x3
+https://www.adelebsen.de/seite/293879,,403x24
 https://www.adendorf.sitzung-online.de/public/,,robots.txtx23
 https://www.aerzen.sitzung-online.de/public/,,robots.txtx23
 https://www.algermissen.de/buergerinformationssystem/,,404x20 robots.txt (Ziel)x3 200x1
@@ -298,7 +298,7 @@ https://www.bad-zwischenahn.de/sessionnet/,,404x24
 https://www.badfallingbostel.de/Rathaus/Information/Ratsinformationssystem/,,200x22 404x13
 https://www.bakum.de/politik-verwaltung/ratsinfosystem/,,404x35
 https://www.bardowick.sitzung-online.de/public/,,robots.txtx23
-https://www.barnstorf.de/allris/,,404x24
+https://www.barnstorf.de/allris/,,404x23 500x1
 https://www.bassum.de/allris/,,404x23 500x1
 https://www.belm.de/Rathaus-Politik/Politik/B%C3%BCrger-und-Ratsinfosystem/,,200x29 429x6
 https://www.bispingen.sitzung-online.de/,,robots.txtx13
@@ -308,18 +308,18 @@ https://www.boldecker-land.sitzung-online.de/public/,,robots.txtx23
 https://www.borkum.sitzung-online.de/public/,,robots.txtx23
 https://www.buchholz.de/allris/,,404x23 500x1
 https://www.bueckeburg.sitzung-online.de/pi/,,robots.txtx24
-https://www.burgwedel.de/allris/,,404x23 500x1
+https://www.burgwedel.de/allris/,,404x18 ReadTimeoutx3 502x2 500x1
 https://www.buxtehude.de/allris/,,404x13 200x11
 https://www.cappeln.sitzung-online.de/public/,,robots.txtx23
 https://www.celle.de/buergerinformationssystem/,,404x23 500x1
 https://www.clausthal-zellerfeld.sitzung-online.de/,,robots.txtx13
 https://www.cremlingen.sitzung-online.de/public/,,robots.txtx23
 https://www.diekholzen.de/buergerinformationssystem/,,404x22 robots.txt (Ziel)x2
-https://www.diepholz.de/allris/,,404x24
+https://www.diepholz.de/allris/,,404x13 500x11
 https://www.doerpen.de/Buergerservice/Buergerinfosystem.htm,,404x23 200x1
 https://www.doerverden.de/verwaltung-politik/politik/sitzungen-versammlungen/,,404x35
 https://www.dransfeld.de/seite/300865,,404x24
-https://www.elm-asse.de/samtgemeinde/ratsinformationssystem/,,ConnectTimeoutx25 404x10
+https://www.elm-asse.de/samtgemeinde/ratsinformationssystem/,,ConnectTimeoutx23 404x11 ConnectionErrorx1
 https://www.elsfleth.de/ratsinformationssystem-sessionnet/,,404x24
 https://www.elze.sitzung-online.de/public/,,robots.txtx23
 https://www.emmerthal.de/allris/,,404x13 200x11
@@ -350,7 +350,7 @@ https://www.kalefeld.sitzung-online.de/public/,,robots.txtx23
 https://www.katlenburglindau.de/allris/,,404x23 500x1
 https://www.kirchdorf.de/portal/seiten/rats-und-buergerinformationssystem-900000006-21900.html,,404x35
 https://www.koenigslutter.sitzung-online.de/public/,,robots.txtx23
-https://www.lachendorf.de/Startseite/Ratsinformations-system/,,200x22 404x13
+https://www.lachendorf.de/Startseite/Ratsinformations-system/,,404x35
 https://www.lamspringe.de/buergerinformationssystem/,,404x24
 https://www.landkreis-harburg.sitzung-online.de/public/,,robots.txtx23
 https://www.landkreis-lueneburg.de/allris/,,404x13 200x11
@@ -382,7 +382,7 @@ https://www.papenteich.de/Rathaus-Politik/Politik/B%C3%BCrger-und-Ratsinformatio
 https://www.rastede.de/politik/bi/,,404x35
 https://www.ratsinfo.bad-harzburg.sitzung-online.de/public/,,robots.txtx23
 https://www.rehburg-loccum.sitzung-online.de/public/,,robots.txtx23
-https://www.rehden.de/allris/,,404x24
+https://www.rehden.de/allris/,,404x23 500x1
 https://www.salzhausen.de/allris/,,404x23 500x1
 https://www.salzhemmendorf.sitzung-online.de/public/,,robots.txtx23
 https://www.samtgemeinde-brome.sitzung-online.de/public/,,robots.txtx23
@@ -390,7 +390,7 @@ https://www.sarstedt.de/allris/,,404x24
 https://www.sassenburg.sitzung-online.de/public/,,robots.txtx23
 https://www.saterland.de/Verwaltung-und-Politik/Politik-/Ratsinformationssystem-/,,200x22 404x13
 https://www.schellerten.info/B%C3%BCrger/Sitzungen/,,200x22 404x13
-https://www.schwafoerden.de/allris/,,404x24
+https://www.schwafoerden.de/allris/,,404x13 500x11
 https://www.seelze.de/buergernah/politik/rats-und-buergerinfo/,,404x35
 https://www.seevetal.de/allris/,,404x23 500x1
 https://www.sehnde.de/allris/,,404x24
@@ -409,7 +409,7 @@ https://www.sickte.sitzung-online.de/public/,,robots.txtx23
 https://www.siedenburg.sitzung-online.de/public/,,robots.txtx23
 https://www.sitzungsdienst-bergen.de/integration/,,robots.txtx24
 https://www.sitzungsdienst-delmenhorst.de/bi-r/home.asp,,robots.txtx24
-https://www.sitzungsdienst-flotwedel.de/bi2/,,robots.txtx24
+https://www.sitzungsdienst-flotwedel.de/bi2/,,ConnectionErrorx24
 https://www.sitzungsdienst-winsen-aller.de/bi/,,robots.txtx24
 https://www.soehlde.de/Rathaus-Politik/Politik/B%C3%BCrger-Ratsinformationssystem/,,200x22 404x13
 https://www.sottrum.de/allris/,,404x23 500x1
