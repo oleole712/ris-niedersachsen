@@ -1,6 +1,6 @@
-## Linkprüfung 2026-11-30
+## Linkprüfung 2026-12-07
 
-11 RIS-Links nicht erreichbar:
+10 RIS-Links nicht erreichbar:
 
 | Kommune | URL | Status |
 |---|---|---|
@@ -14,4 +14,3 @@
 | Löningen | https://ratsinfoservice.de/ris/loeningen/ | ConnectionError |
 | Wangerooge | https://ratsinfo.wangerooge.de/ | 503 |
 | Bunde | https://ratsinfo.gemeinde-bunde.de/bi/ | 404 |
-| Landkreis Wesermarsch | https://kreistagsinformation.landkreis-wesermarsch.de/bi/ | 503 |
