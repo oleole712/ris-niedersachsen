@@ -1,6 +1,6 @@
 # Prüfliste
 
-Offene Einträge: **20**
+Offene Einträge: **22**
 
 Wird von `scripts/build_db.py` automatisch erzeugt. Erledigte Einträge verschwinden, sobald sie mit `scripts/manuell.py` korrigiert sind.
 
@@ -20,7 +20,7 @@ Seite öffnen, den Link ins eigentliche RIS suchen und eintragen.
 | `031590000000` | Landkreis Göttingen | [öffnen](https://www.landkreisgoettingen.de/Landkreis/Politik/Kreistags-Infos-f%C3%BCr-B%C3%BCrger-innen/) | Ziel des Links nicht automatisch ermittelbar |
 | `034545402000` | Samtgemeinde Freren | [öffnen](https://www.freren.de/rathaus/ratsinformationssystem/ratsinformationssystem.html) |  |
 
-## nicht erreichbar (13)
+## nicht erreichbar (15)
 
 Link war bei der letzten Prüfung tot (404/5xx/Host nicht erreichbar).
 
@@ -31,6 +31,8 @@ Link war bei der letzten Prüfung tot (404/5xx/Host nicht erreichbar).
 | `032510000000` | Landkreis Diepholz | [öffnen](https://www.diepholz.de/allris/) | Linktext: Sitzungskalender |
 | `032510042042` | Twistringen | [öffnen](https://www.twistringen.de/allris/) | Linktext: SITZUNGSKALENDER |
 | `032515403000` | Samtgemeinde Bruchhausen-Vilsen | [öffnen](https://ratsinfo-bruvi.de/buergerinfo/) | Linktext: Zur Tagesordnung |
+| `032515405000` | Samtgemeinde Rehden | [öffnen](https://www.rehden.de/allris/) | Linktext: Sitzungskalender |
+| `032515405046` | Wetschen | [öffnen](https://www.rehden.de/allris/gr010?menu=Gemeinde%2BWetschen) | Bereich im RIS der Samtgemeinde; Linktext: Gemeinde Wetschen |
 | `032515406000` | Samtgemeinde Schwaförden | [öffnen](https://www.schwafoerden.de/allris/) | Linktext: Sitzungskalender |
 | `033515402000` | Samtgemeinde Flotwedel | [öffnen](https://www.sitzungsdienst-flotwedel.de/bi2/) | Linktext: iframe |
 | `034530001001` | Barßel | [öffnen](https://barssel.more-rubin1.de/page.php) | Linktext: Ortsrecht |

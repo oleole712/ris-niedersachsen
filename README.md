@@ -19,7 +19,7 @@ Stand des Gebietsbestands: 12.10.2026, also vor dem 01.11.2026 (siehe unten).
 ## Stand der RIS-Erfassung
 
 <!-- STATUS:START -->
-Automatisch erzeugt am 07.12.2026.
+Automatisch erzeugt am 14.12.2026.
 
 - RIS-Träger (ohne Mitgliedsgemeinden) mit Link: **439 von 440**
 - Mitgliedsgemeinden mit eigenem Bereich im RIS: **85 von 650**, die übrigen sind über das RIS ihrer Samtgemeinde zugeordnet
@@ -29,8 +29,8 @@ Automatisch erzeugt am 07.12.2026.
 
 | Status in `data/ris.csv` | Einträge |
 |---|---:|
-| gefunden | 505 |
-| nicht erreichbar | 13 |
+| gefunden | 503 |
+| nicht erreichbar | 15 |
 | kein separates RIS | 2 |
 | Einstiegsseite | 2 |
 | kein öffentliches RIS gefunden | 1 |
