@@ -19,18 +19,18 @@ Stand des Gebietsbestands: 12.10.2026, also vor dem 01.11.2026 (siehe unten).
 ## Stand der RIS-Erfassung
 
 <!-- STATUS:START -->
-Automatisch erzeugt am 14.12.2026.
+Automatisch erzeugt am 16.12.2026.
 
 - RIS-Träger (ohne Mitgliedsgemeinden) mit Link: **439 von 440**
-- Mitgliedsgemeinden mit eigenem Bereich im RIS: **85 von 650**, die übrigen sind über das RIS ihrer Samtgemeinde zugeordnet
-- Häufigste Software: SessionNet (137), ALLRIS (96), ALLRIS 4 (95), SD.NET RIM (89), gremien.info (20), TYPO3-RIS (EDV Helmstedt) (9), SD.NET (6), regisafe RIS (6)
+- Mitgliedsgemeinden mit eigenem Bereich im RIS: **86 von 650**, die übrigen sind über das RIS ihrer Samtgemeinde zugeordnet
+- Häufigste Software: SessionNet (137), ALLRIS (96), ALLRIS 4 (95), SD.NET RIM (89), gremien.info (20), TYPO3-RIS (EDV Helmstedt) (10), SD.NET (6), regisafe RIS (6)
 - OParl-Schnittstellen gefunden: **0**
 - Offene Punkte: siehe [PRUEFLISTE.md](PRUEFLISTE.md)
 
 | Status in `data/ris.csv` | Einträge |
 |---|---:|
-| gefunden | 503 |
-| nicht erreichbar | 15 |
+| gefunden | 505 |
+| nicht erreichbar | 14 |
 | kein separates RIS | 2 |
 | Einstiegsseite | 2 |
 | kein öffentliches RIS gefunden | 1 |
