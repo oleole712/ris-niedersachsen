@@ -19,17 +19,17 @@ Stand des Gebietsbestands: 12.10.2026, also vor dem 01.11.2026 (siehe unten).
 ## Stand der RIS-Erfassung
 
 <!-- STATUS:START -->
-Automatisch erzeugt am 16.12.2026.
+Automatisch erzeugt am 20.12.2026.
 
-- RIS-Träger (ohne Mitgliedsgemeinden) mit Link: **439 von 440**
+- RIS-Träger (ohne Mitgliedsgemeinden) mit Link: **440 von 441**
 - Mitgliedsgemeinden mit eigenem Bereich im RIS: **86 von 650**, die übrigen sind über das RIS ihrer Samtgemeinde zugeordnet
-- Häufigste Software: SessionNet (137), ALLRIS (96), ALLRIS 4 (95), SD.NET RIM (89), gremien.info (20), TYPO3-RIS (EDV Helmstedt) (10), SD.NET (6), regisafe RIS (6)
+- Häufigste Software: SessionNet (137), ALLRIS (96), ALLRIS 4 (95), SD.NET RIM (90), gremien.info (20), TYPO3-RIS (EDV Helmstedt) (10), SD.NET (6), regisafe RIS (6)
 - OParl-Schnittstellen gefunden: **0**
 - Offene Punkte: siehe [PRUEFLISTE.md](PRUEFLISTE.md)
 
 | Status in `data/ris.csv` | Einträge |
 |---|---:|
-| gefunden | 505 |
+| gefunden | 506 |
 | nicht erreichbar | 14 |
 | kein separates RIS | 2 |
 | Einstiegsseite | 2 |
@@ -87,9 +87,11 @@ Zum 01.11.2026 sind die Samtgemeinde Nordkehdingen und ihre Mitgliedsgemeinden B
 Freiburg (Elbe), Krummendeich, Oederquart und Wischhafen aufgelöst. Aus ihnen ist die
 Einheitsgemeinde Nordkehdingen neu gebildet worden (Gesetz vom 03.03.2026, Nds. GVBl. 2026 Nr. 19).
 Die aufgelösten Einträge haben in `gueltig_bis` den Wert `2026-10-31` und bleiben vorerst im
-Datensatz, damit ihr Schlüssel nachvollziehbar bleibt. Die neue Gemeinde wird ergänzt, sobald
-ihr amtlicher Regionalschlüssel veröffentlicht ist (Stand 01.12.2026: noch nicht veröffentlicht; das amtliche Gemeindeverzeichnis zeigt noch den Gebietsstand 30.09.2026).
-Bis dahin bleibt das bisherige RIS der Samtgemeinde (nordkehdingen.ratsinfomanagement.net)
+Datensatz, damit ihr Schlüssel nachvollziehbar bleibt. Die neue Gemeinde ist mit dem
+Schlüssel `03359041` (ARS `033590041041`) **vorläufig** eingetragen. Der Schlüssel stammt aus
+Wikipedia und ist amtlich noch nicht bestätigt (Stand 20.12.2026: das amtliche Gemeindeverzeichnis
+zeigt noch den Gebietsstand 30.09.2026). Er wird mit dem Verzeichnis zum 31.12.2026 abgeglichen.
+Als RIS ist das bisherige RIS der Samtgemeinde (nordkehdingen.ratsinfomanagement.net)
 eingetragen. Ob es für die neue Gemeinde weitergeführt wird, ist noch nicht geprüft.
 
 ## Quellen und Lizenz

@@ -341,6 +341,7 @@ ars,name,ris_url,software,oparl_url,quelle,status,http_status,geprueft_am,bemerk
 033590013013,Drochtersen,https://ris.drochtersen.de/,,,crawler,gefunden,200,2026-12-14,Linktext: ***Hier gehts zum Ratsinformationssystem***
 033590028028,Jork,https://www.jork.de/allris/,ALLRIS 4,,manuell,gefunden,200,2026-12-14,manuell geprüft 2026-10-22; bisheriges System sitzungsdienst-jork.de nur bis 01.08.2024
 033590038038,Stade,https://www.stadt-stade.info/Sitzungskalender,SessionNet,,manuell,gefunden,Weiterleitung (robots.txt),2026-12-14,
+033590041041,Nordkehdingen,https://nordkehdingen.ratsinfomanagement.net/,SD.NET RIM,,manuell,gefunden (Server blockt automatische Abrufe),,2026-12-20,RIS der früheren Samtgemeinde; Weiterführung für die neue Gemeinde nicht geprüft
 033595401000,Samtgemeinde Apensen,https://www.apensen.sitzung-online.de/public/,ALLRIS 4,,crawler,gefunden (Prüfung durch robots.txt untersagt),robots.txt,2026-12-14,Linktext: Bürgerinformation
 033595402000,Samtgemeinde Fredenbeck,https://www.fredenbeck.sitzung-online.de/public/,ALLRIS 4,,crawler,gefunden (Prüfung durch robots.txt untersagt),robots.txt,2026-12-14,Linktext: Bürgerinformationssystem
 033595403000,Samtgemeinde Harsefeld,https://www.harsefeld.de/allris/,ALLRIS,,crawler,gefunden,200,2026-12-14,Linktext: Ratsinformationssystem
