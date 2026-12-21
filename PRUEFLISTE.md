@@ -1,6 +1,6 @@
 # Prüfliste
 
-Offene Einträge: **21**
+Offene Einträge: **22**
 
 Wird von `scripts/build_db.py` automatisch erzeugt. Erledigte Einträge verschwinden, sobald sie mit `scripts/manuell.py` korrigiert sind.
 
@@ -20,7 +20,7 @@ Seite öffnen, den Link ins eigentliche RIS suchen und eintragen.
 | `031590000000` | Landkreis Göttingen | [öffnen](https://www.landkreisgoettingen.de/Landkreis/Politik/Kreistags-Infos-f%C3%BCr-B%C3%BCrger-innen/) | Ziel des Links nicht automatisch ermittelbar |
 | `034545402000` | Samtgemeinde Freren | [öffnen](https://www.freren.de/rathaus/ratsinformationssystem/ratsinformationssystem.html) |  |
 
-## nicht erreichbar (14)
+## nicht erreichbar (15)
 
 Link war bei der letzten Prüfung tot (404/5xx/Host nicht erreichbar).
 
@@ -28,6 +28,7 @@ Link war bei der letzten Prüfung tot (404/5xx/Host nicht erreichbar).
 |---|---|---|---|
 | `031550011011` | Northeim | [öffnen](https://northeim.more-rubin1.de/) | Linktext: Rat und Ortsräte |
 | `031550013013` | Einbeck | [öffnen](https://ris.kdgoe.de/EIN_public/) | Linktext: 37 Mitgliedern |
+| `032410004004` | Burgwedel | [öffnen](https://www.burgwedel.de/allris/) | Linktext: Sitzungskalender |
 | `032510000000` | Landkreis Diepholz | [öffnen](https://www.diepholz.de/allris/) | Linktext: Sitzungskalender |
 | `032510042042` | Twistringen | [öffnen](https://www.twistringen.de/allris/) | Linktext: SITZUNGSKALENDER |
 | `032515403000` | Samtgemeinde Bruchhausen-Vilsen | [öffnen](https://ratsinfo-bruvi.de/buergerinfo/) | Linktext: Zur Tagesordnung |
